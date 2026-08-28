@@ -1,0 +1,73 @@
+document_id,version,field,ground_truth,predicted,exact_match,fuzzy_score
+doc_01,original,document_id,doc_01,NOT_FOUND,0,0.267
+doc_01,original,owner_names,['Ramesh Kumar Sharma'],"['is the absolute', 'and in possession', 'has agreed to', 'Signature Govt St', 'Ramesh Kumar Sharma']",0,0.352
+doc_01,original,father_husband_name,Shyam Lal Sharma,Shyam Lal Sharma,1,1.0
+doc_01,original,survey_plot_khasra,Khasra No. 123/45,Khasra No. 123/45,1,1.0
+doc_01,original,area,2.5 Bigha (approx 1500 Sq. Yards),2.5 Bigha (approx 1500 Sq. Yards) situated at Village Rampur,0,0.71
+doc_01,original,village,Rampur,Rampur,1,1.0
+doc_01,original,tehsil,Jaipur,Jaipur,1,1.0
+doc_01,original,district,Jaipur,Jaipur,1,1.0
+doc_01,original,state,Rajasthan,NOT_FOUND,0,0.222
+doc_01,original,registration_number,RJ/JPR/2023/4567,RJ/JPR/2023/4567,1,1.0
+doc_01,original,registration_date,15-03-2023,15-03-2023,1,1.0
+doc_01,original,mutation_number,MUT/RJ/2023/1122,MUT/RJ/2023/1122,1,1.0
+doc_01,degraded,document_id,doc_01,NOT_FOUND,0,0.267
+doc_01,degraded,owner_names,['Ramesh Kumar Sharma'],"['is the absolute', 'and in possession', 'has agreed to', 'Ramesh Kumar Sharma']",0,0.427
+doc_01,degraded,father_husband_name,Shyam Lal Sharma,Shyam Lal Sharma,1,1.0
+doc_01,degraded,survey_plot_khasra,Khasra No. 123/45,Khasra No. 123/45,1,1.0
+doc_01,degraded,area,2.5 Bigha (approx 1500 Sq. Yards),2.5 Bigha (approx 1500 Sq. Yards) situated at Village Rampur,0,0.71
+doc_01,degraded,village,Rampur,Rampur,1,1.0
+doc_01,degraded,tehsil,Jaipur,Jaipur,1,1.0
+doc_01,degraded,district,Jaipur,Jaipur,1,1.0
+doc_01,degraded,state,Rajasthan,NOT_FOUND,0,0.222
+doc_01,degraded,registration_number,RJ/JPR/2023/4567,Rj/JPR/202,0,0.769
+doc_01,degraded,registration_date,15-03-2023,15-03-2023,1,1.0
+doc_01,degraded,mutation_number,MUT/RJ/2023/1122,MUT/RJ/2023/1122,1,1.0
+doc_02,original,document_id,doc_02,NOT_FOUND,0,0.267
+doc_02,original,owner_names,['Sunita Devi'],"['hereby declares that', 'Sunita Devi\nPurchaser', 'Signature Govt St', 'Sunita Devi']",0,0.256
+doc_02,original,father_husband_name,Rajesh Singh (Husband),Shri Dharam Singh,0,0.41
+doc_02,original,survey_plot_khasra,"Plot No. 78/9, Khewat No. 45",Plot No. 78/9,0,0.634
+doc_02,original,area,1200 Sq. Ft. (111.48 Sq. Mtr),1200 Sq. Ft. (111.48 Sq. Mtr),1,1.0
+doc_02,original,village,Kheri,Kheri,1,1.0
+doc_02,original,tehsil,Sohna,Sohna,1,1.0
+doc_02,original,district,Gurugram,Gurugram,1,1.0
+doc_02,original,state,Haryana,NOT_FOUND,0,0.125
+doc_02,original,registration_number,HR/GGN/2022/8910,HR/GGN/2022/8910,1,1.0
+doc_02,original,registration_date,22-07-2022,22-07-2022,1,1.0
+doc_02,original,mutation_number,MUT/HR/2022/3345,MUT/HR/2022/3345,1,1.0
+doc_02,degraded,document_id,doc_02,NOT_FOUND,0,0.267
+doc_02,degraded,owner_names,['Sunita Devi'],"['hereby declares that', 'Sunita Devi\nPurchaser', 'Sunita Devi']",0,0.328
+doc_02,degraded,father_husband_name,Rajesh Singh (Husband),Shri Dharam Singh,0,0.41
+doc_02,degraded,survey_plot_khasra,"Plot No. 78/9, Khewat No. 45",Plot No. 78/9,0,0.634
+doc_02,degraded,area,1200 Sq. Ft. (111.48 Sq. Mtr),1200 Sq. Ft. (111.48 Sq. Mtr),1,1.0
+doc_02,degraded,village,Kheri,Kheri,1,1.0
+doc_02,degraded,tehsil,Sohna,Sohna,1,1.0
+doc_02,degraded,district,Gurugram,Gurugram,1,1.0
+doc_02,degraded,state,Haryana,NOT_FOUND,0,0.125
+doc_02,degraded,registration_number,HR/GGN/2022/8910,HR/GGN/2022/8910,1,1.0
+doc_02,degraded,registration_date,22-07-2022,22-07-2022,1,1.0
+doc_02,degraded,mutation_number,MUT/HR/2022/3345,MUT/HR/2022/3345,1,1.0
+doc_03,original,document_id,doc_03,NOT_FOUND,0,0.267
+doc_03,original,owner_names,"['Abdul Karim', 'Fatima Begum']","['Signature Govt St', 'Abdul Karim', 'Ravi Kumar']",0,0.537
+doc_03,original,father_husband_name,Mohammed Yusuf (Father of Abdul Karim),Mohammed Yusuf,0,0.538
+doc_03,original,survey_plot_khasra,"Survey No. 56/B, Plot No. 45",Plot No. 12,0,0.462
+doc_03,original,area,2500 Sq. Yards (2090 Sq. Mtr),2500 Sq. Yards (2090 Sq. Mtr),1,1.0
+doc_03,original,village,Alwal,Name,0,0.222
+doc_03,original,tehsil,Malkajgiri,NOT_FOUND,0,0.0
+doc_03,original,district,Medchal-Malkajgiri,NOT_FOUND,0,0.074
+doc_03,original,state,Telangana,NOT_FOUND,0,0.222
+doc_03,original,registration_number,TG/MED/2023/1245,TG/MED/2023/1245,1,1.0
+doc_03,original,registration_date,10-11-2023,10-11-2023,1,1.0
+doc_03,original,mutation_number,MUT/TG/2023/9876,MUT/TG/2023/9876,1,1.0
+doc_03,degraded,document_id,doc_03,NOT_FOUND,0,0.267
+doc_03,degraded,owner_names,"['Abdul Karim', 'Fatima Begum']","['Abdul Karim', 'Ravi Kumar']",0,0.75
+doc_03,degraded,father_husband_name,Mohammed Yusuf (Father of Abdul Karim),Mohammed Yusuf,0,0.538
+doc_03,degraded,survey_plot_khasra,"Survey No. 56/B, Plot No. 45",Plot No. 12,0,0.462
+doc_03,degraded,area,2500 Sq. Yards (2090 Sq. Mtr),2500 Sq. Yards (2090 Sq. Mtr),1,1.0
+doc_03,degraded,village,Alwal,Name,0,0.222
+doc_03,degraded,tehsil,Malkajgiri,NOT_FOUND,0,0.0
+doc_03,degraded,district,Medchal-Malkajgiri,NOT_FOUND,0,0.074
+doc_03,degraded,state,Telangana,NOT_FOUND,0,0.222
+doc_03,degraded,registration_number,TG/MED/2023/1245,TG/MED/2023/1245,1,1.0
+doc_03,degraded,registration_date,10-11-2023,10-11-2023,1,1.0
+doc_03,degraded,mutation_number,MUT/TG/2023/9876,MUT/TG/2023/9876,1,1.0
