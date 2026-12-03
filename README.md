@@ -1,5 +1,5 @@
 # AI Testing - OCR & Document AI Evaluation
-### Kalpit Pvt Ltd, UK | AI Testing Engineer (OCR & Document AI) Take-Home
+### Kalpit Pvt Ltd, UK | AI Testing Engineer (OCR & Document AI) work-Home
 
 > **Focus:** Rigorous testing thinking, automation quality, and risk awareness — not just high accuracy numbers.
 
